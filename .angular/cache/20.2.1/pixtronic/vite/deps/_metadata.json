@@ -1,0 +1,67 @@
+{
+  "hash": "d320b165",
+  "configHash": "bd541fe5",
+  "lockfileHash": "7a16b0ee",
+  "browserHash": "65281b2c",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "f9bdf4bd",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "966ea60f",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "407a045c",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "1b63533e",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "e95026f0",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "852f2afe",
+      "needsInterop": false
+    },
+    "ngx-paypal": {
+      "src": "../../../../../../node_modules/ngx-paypal/fesm2020/ngx-paypal.mjs",
+      "file": "ngx-paypal.js",
+      "fileHash": "f957385b",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-C6SDOPWC": {
+      "file": "chunk-C6SDOPWC.js"
+    },
+    "chunk-ZL6WH26R": {
+      "file": "chunk-ZL6WH26R.js"
+    },
+    "chunk-HMW2UYRC": {
+      "file": "chunk-HMW2UYRC.js"
+    },
+    "chunk-YW65FSQM": {
+      "file": "chunk-YW65FSQM.js"
+    },
+    "chunk-2AFYHOAX": {
+      "file": "chunk-2AFYHOAX.js"
+    }
+  }
+}
